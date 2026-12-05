@@ -20,7 +20,7 @@ function App() {
                 />
                 <Route path="*" element={<NotFound />} />
             </Routes>
-            <p>Mon application est déployée avec Vercel!</p>
+            <h1>Mon application est déployée avec Vercel!</h1>
         </div>
     );
 }
